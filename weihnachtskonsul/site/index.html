@@ -54,7 +54,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .fuss{font-size:1rem;opacity:.86;margin-top:48px;border-top:1px solid rgba(240,185,58,.5);padding-top:16px}
 
 /* Schriftrolle */
-#rolle{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px 20px;background:var(--purpur);transition:opacity .5s .45s,visibility 0s .95s;overflow:auto}
+#rolle{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;justify-content:safe center;padding:16px 20px;background:var(--purpur);transition:opacity .5s .45s,visibility 0s .95s;overflow:auto}
 #rolle .reiter{width:min(46vw,210px,26vh);margin-bottom:10px;flex:none}
 .stab{width:min(100%,25rem);height:22px;background:#8a4f22;border:3px solid var(--tinte);border-radius:11px;position:relative;flex:none;z-index:1}
 .stab::before,.stab::after{content:"";position:absolute;top:-1px;width:16px;height:18px;background:var(--gold);border:3px solid var(--tinte);border-radius:5px;box-sizing:border-box}
@@ -68,6 +68,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 #rolle.start .blatt,#rolle.weg .blatt{grid-template-rows:0fr}
 #rolle.weg{opacity:0;visibility:hidden}
 
+@media (max-height:700px){#rolle .reiter{width:min(30vw,17vh)}.blatt .text{padding:16px 18px 18px}.blatt p{margin-top:8px;line-height:1.38}.blatt button{margin-top:14px}}
 @media (min-width:900px){
   body{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(400px,1fr)}
   #karte{position:sticky;top:0;height:100vh}
@@ -133,7 +134,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <script>
 /* ============ Hier kannst du Texte ändern ============ */
 const NAME = 'Jannes';
-const ABSENDER = 'Dein Onkel Christoph';
+const ABSENDER = 'Christoph, Luisa, Julius und Justus';
 
 /* Lageberichte je Land. "in" = Satzteil für den Brief, "lat" = Name auf Latein. */
 const LAENDER = {
@@ -361,7 +362,7 @@ function zeigen(d){
   $('gruss').textContent='Ave, '+NAME+'!';
   $('brief').textContent=da
     ?'Dein römischer Konsul von OverSimplified ist angekommen. Der Triumphzug darf beginnen.'
-    :'Zu Weihnachten bekommst du den römischen Konsul von OverSimplified. Er ist 13 Zentimeter groß, bestens gerüstet und leider noch '+(de?'nicht ganz da':woIn)+'.';
+    :'Zu Weihnachten bekommst du von uns den römischen Konsul von OverSimplified. Er ist 13 Zentimeter groß, bestens gerüstet und leider noch '+(de?'nicht ganz da':woIn)+'.';
   $('absender').replaceChildren('Frohe Weihnachten!',document.createElement('br'),ABSENDER);
 
   const kopf={unterwegs:['Consul in itinere','Der Konsul ist auf dem Marsch'],in_zustellung:['Consul ante portas','Der Konsul steht vor den Toren'],
