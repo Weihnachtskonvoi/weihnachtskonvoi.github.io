@@ -1,0 +1,9 @@
+{
+  "name": "weihnachtskonsul",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "all-the-cities": "3.1.0",
+    "playwright-core": "1.66.1"
+  }
+}

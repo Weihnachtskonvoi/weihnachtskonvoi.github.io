@@ -1,0 +1,11 @@
+{
+  "status": "unterwegs",
+  "geprueft": null,
+  "stationen": [
+    { "zeit": "2026-12-21T13:59", "ort": "Dongguan", "land": "CN", "lat": 23.02, "lon": 113.75 }
+  ],
+  "ereignisse": [
+    { "zeit": "2026-12-21T13:59", "text": "Shipment label created", "ort": "Dongguan", "land": "CN" },
+    { "zeit": "2026-12-21T13:59", "text": "Shipment acceptance", "ort": "Dongguan", "land": "CN" }
+  ]
+}
