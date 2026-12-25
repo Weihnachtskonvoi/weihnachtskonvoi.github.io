@@ -1,11 +1,33 @@
 {
   "status": "unterwegs",
-  "geprueft": null,
+  "geprueft": "2026-12-25T10:48:28.790Z",
   "stationen": [
-    { "zeit": "2026-12-21T13:59", "ort": "Dongguan", "land": "CN", "lat": 23.02, "lon": 113.75 }
+    {
+      "zeit": "2026-12-25T17:30",
+      "ort": "Dongguan",
+      "land": "CN",
+      "lat": 23.02,
+      "lon": 113.75
+    }
   ],
   "ereignisse": [
-    { "zeit": "2026-12-21T13:59", "text": "Shipment label created", "ort": "Dongguan", "land": "CN" },
-    { "zeit": "2026-12-21T13:59", "text": "Shipment acceptance", "ort": "Dongguan", "land": "CN" }
+    {
+      "zeit": "2026-12-21T13:59",
+      "text": "Shipment label created",
+      "ort": "Dongguan",
+      "land": "CN"
+    },
+    {
+      "zeit": "2026-12-21T13:59",
+      "text": "Shipment acceptance",
+      "ort": "Dongguan",
+      "land": "CN"
+    },
+    {
+      "zeit": "2026-12-25T17:30",
+      "text": "Departed facility",
+      "ort": "Dongguan",
+      "land": "CN"
+    }
   ]
 }
